@@ -1,0 +1,10 @@
+numpy>=2.0.0
+scipy>=1.16.0
+scikit-image>=0.25.0
+tifffile>=2025.6.0
+imageio>=2.37.0
+imageio-ffmpeg>=0.6.0
+dask>=2025.7.0
+napari>=0.6.0
+PyQt6>=6.9.0
+pillow>=11.0.0
